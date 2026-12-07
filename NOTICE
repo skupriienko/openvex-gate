@@ -1,0 +1,9 @@
+cra-csaf-openvex-linter
+Copyright 2026 Serhii Kupriienko
+
+This product includes software developed for EU Cyber Resilience Act
+(Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM,
+ENISA EUVD matching, and Article 14 ENISA SRP 24h bundle pre-flight validation.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE) for the open-source core,
+with optional Commercial License terms (see LICENSE-COMMERCIAL.md) for enterprise deployments.

@@ -1,0 +1,14 @@
+[package]
+name = "cra-csaf-worker"
+version = "1.0.0"
+edition = "2021"
+description = "Pure Safe Rust stdio worker for PURL parsing and SemVer range matching in cra-csaf-openvex-linter"
+license = "Apache-2.0"
+
+[lib]
+name = "cra_csaf_worker"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cra-csaf-worker"
+path = "src/main.rs"

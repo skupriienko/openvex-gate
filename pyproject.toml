@@ -1,0 +1,95 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cra-csaf-openvex-linter"
+version = "1.0.0"
+description = "Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, ENISA EUVD & 24h Art. 14 SRP Bundle Linter"
+readme = "README.md"
+authors = [
+  { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
+]
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-COMMERCIAL.md", "NOTICE"]
+requires-python = ">=3.11"
+keywords = [
+  "eu-cra",
+  "cyber-resilience-act",
+  "csaf",
+  "openvex",
+  "sbom",
+  "cyclonedx",
+  "spdx",
+  "purl",
+  "enisa-euvd",
+  "enisa-srp",
+  "sarif",
+  "mcp",
+  "devsecops"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Rust",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "pytest-cov>=5.0.0",
+  "hypothesis>=6.100.0",
+  "ruff>=0.4.0",
+  "mypy>=1.10.0",
+  "bandit>=1.7.8",
+  "build>=1.2.0"
+]
+
+[project.scripts]
+cra-csaf-openvex-linter = "cra_csaf_openvex_linter.cli:main"
+cra-csaf-openvex-linter-mcp = "cra_csaf_openvex_linter.mcp_server:main"
+
+[project.urls]
+Homepage = "https://skupriienko.github.io/"
+Repository = "https://github.com/skupriienko/cra-csaf-openvex-linter"
+Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
+Issues = "https://github.com/skupriienko/cra-csaf-openvex-linter/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cra_csaf_openvex_linter = ["py.typed", "rust_core/py.typed"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-v --strict-markers"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "S"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]
+"examples/**" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
