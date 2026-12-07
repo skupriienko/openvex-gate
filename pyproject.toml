@@ -93,3 +93,7 @@ python_version = "3.11"
 strict = true
 warn_return_any = true
 warn_unused_configs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/cra_csaf_openvex_linter"]
+tests_dir = ["tests"]
