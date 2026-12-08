@@ -56,9 +56,9 @@ def export_sarif(report: LintReport, *, tool_version: str = "1.0.0") -> dict[str
             {
                 "tool": {
                     "driver": {
-                        "name": "cra-csaf-openvex-linter",
+                        "name": "openvex-gate",
                         "version": tool_version,
-                        "informationUri": "https://github.com/skupriienko/cra-csaf-openvex-linter",
+                        "informationUri": "https://github.com/skupriienko/openvex-gate",
                         "rules": list(rules_by_id.values()),
                     }
                 },

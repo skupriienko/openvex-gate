@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 import time
 
-from cra_csaf_openvex_linter import cross_check_artifacts, parse_purl, semver_matches
-from cra_csaf_openvex_linter.rust_core import get_worker_client
+from openvex_gate import cross_check_artifacts, parse_purl, semver_matches
+from openvex_gate.rust_core import get_worker_client
 
 
 def main() -> None:

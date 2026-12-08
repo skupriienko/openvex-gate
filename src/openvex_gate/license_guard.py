@@ -1,4 +1,4 @@
-"""Dual-contour license guard for cra-csaf-openvex-linter (Apache-2.0 / Commercial)."""
+"""Dual-contour license guard for openvex-gate (Apache-2.0 / Commercial)."""
 
 from __future__ import annotations
 

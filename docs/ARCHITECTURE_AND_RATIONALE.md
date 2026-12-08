@@ -2,7 +2,7 @@
 
 ## Design Goals
 
-`cra-csaf-openvex-linter` is a **100% deterministic** CI/CD compliance gate for **EU Cyber Resilience Act (Regulation (EU) 2024/2847)** vulnerability handling and **Article 14 ENISA Single Reporting Platform (SRP)** 24-hour Early Warning preparation.
+`openvex-gate` is a **100% deterministic** CI/CD compliance gate for **EU Cyber Resilience Act (Regulation (EU) 2024/2847)** vulnerability handling and **Article 14 ENISA Single Reporting Platform (SRP)** 24-hour Early Warning preparation.
 
 1. **Zero Runtime Python Dependencies:** Uses Python `>=3.11` stdlib only (`dependencies = []`) to eliminate transitive supply-chain exposure in security pipelines.
 2. **Pure Safe Rust Subprocess Worker (`RB-ENG-11`):**

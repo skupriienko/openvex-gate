@@ -1,4 +1,4 @@
-"""Shared test fixtures for `cra-csaf-openvex-linter`."""
+"""Shared test fixtures for `openvex-gate`."""
 
 from __future__ import annotations
 

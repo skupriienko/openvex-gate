@@ -18,7 +18,7 @@ from .srp_bundle import generate_srp_bundle, render_srp_markdown
 
 MCP_PROTOCOL_VERSION = "2026-07-28"
 MAX_MESSAGE_BYTES = 4 * 1024 * 1024
-SERVER_NAME = "cra-csaf-openvex-linter"
+SERVER_NAME = "openvex-gate"
 SERVER_VERSION = "1.0.0"
 
 _TOOLS: list[dict[str, Any]] = [
@@ -312,7 +312,7 @@ def serve_stdio(stdin: BinaryIO | None = None, stdout: BinaryIO | None = None) -
 
 
 def main(argv: list[str] | None = None) -> int:
-    """Entrypoint for `cra-csaf-openvex-linter-mcp`."""
+    """Entrypoint for `openvex-gate-mcp`."""
     _ = argv
     return serve_stdio()
 

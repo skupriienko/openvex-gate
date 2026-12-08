@@ -5,7 +5,7 @@ from __future__ import annotations
 from hypothesis import given
 from hypothesis import strategies as st
 
-from cra_csaf_openvex_linter.rust_core.fallback import parse_purl, semver_matches
+from openvex_gate.rust_core.fallback import parse_purl, semver_matches
 
 _SAFE_IDENT = st.text(alphabet="abcdefghijklmnopqrstuvwxyz0123456789-", min_size=1, max_size=16).filter(
     lambda s: not s.startswith("-") and not s.endswith("-")

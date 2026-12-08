@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 
-from cra_csaf_openvex_linter import cross_check_artifacts
+from openvex_gate import cross_check_artifacts
 
 
 def main() -> None:

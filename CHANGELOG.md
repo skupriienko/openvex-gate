@@ -1,6 +1,12 @@
 # Changelog
 
-All notable changes to `cra-csaf-openvex-linter` will be documented in this file.
+## [1.0.1] - 2026-12-08
+
+- Renamed repository and Python package to `openvex-gate` (`openvex_gate`).
+- Added `docs/spec.md`, verified `examples/`, and polished `README.md` and package metadata.
+- Verified `pytest`, CLI entrypoints, and Rust checks (where applicable).
+
+All notable changes to `openvex-gate` will be documented in this file.
 
 ## [1.0.0] - 2026-12-07
 
@@ -16,5 +22,5 @@ All notable changes to `cra-csaf-openvex-linter` will be documented in this file
 - **Pure Safe Rust Worker (`cra-csaf-worker`):**
   - `#![forbid(unsafe_code)]` persistent `--worker` JSON-line stdio subprocess IPC with automatic Python fallback (`rust_core/{worker.py,fallback.py}`).
 - **CLI & MCP `2026-07-28` Server:**
-  - `cra-csaf-openvex-linter` CLI (`lint`, `cross-check`, `match-euvd`, `generate-srp-bundle`, `export-sarif`, `verify-license`, `benchmark`, `mcp`).
-  - `cra-csaf-openvex-linter-mcp` stdio JSON-RPC 2.0 server with 7 tools and 4 MiB frame guard.
+  - `openvex-gate` CLI (`lint`, `cross-check`, `match-euvd`, `generate-srp-bundle`, `export-sarif`, `verify-license`, `benchmark`, `mcp`).
+  - `openvex-gate-mcp` stdio JSON-RPC 2.0 server with 7 tools and 4 MiB frame guard.

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from cra_csaf_openvex_linter import (
+from openvex_gate import (
     cross_check_artifacts,
     export_sarif,
     extract_sbom_components,

@@ -1,6 +1,6 @@
 #![forbid(unsafe_code)]
 
-//! Persistent stdio JSON-line subprocess worker for `cra-csaf-openvex-linter`.
+//! Persistent stdio JSON-line subprocess worker for `openvex-gate`.
 
 use std::env;
 use std::io::{self, BufRead, BufWriter, Write};

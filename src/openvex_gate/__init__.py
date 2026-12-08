@@ -11,7 +11,7 @@ from .sarif import export_sarif
 from .sbom import extract_sbom_components
 from .srp_bundle import generate_srp_bundle, render_srp_markdown
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 __all__ = [
     "EuvdEntry",

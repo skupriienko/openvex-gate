@@ -1,20 +1,20 @@
 ---
-name: cra-csaf-openvex-linter
+name: openvex-gate
 description: Deterministic EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, ENISA EUVD & 24h Art. 14 ENISA SRP Bundle Linter.
 ---
 
-# `cra-csaf-openvex-linter` Agent Skill
+# `openvex-gate` Agent Skill
 
 ## Quick CLI Commands
 
-- `cra-csaf-openvex-linter lint --sbom sbom.json --csaf csaf.json --openvex vex.json`
-- `cra-csaf-openvex-linter cross-check --sbom sbom.json --openvex vex.json`
-- `cra-csaf-openvex-linter match-euvd --sbom sbom.json --euvd-snapshot euvd.json`
-- `cra-csaf-openvex-linter generate-srp-bundle --sbom sbom.json --euvd-snapshot euvd.json --out-dir ./srp-bundle`
-- `cra-csaf-openvex-linter export-sarif --sbom sbom.json --openvex vex.json --out results.sarif`
-- `cra-csaf-openvex-linter verify-license`
-- `cra-csaf-openvex-linter benchmark --iterations 500`
-- `cra-csaf-openvex-linter-mcp` (Stdio MCP `2026-07-28`)
+- `openvex-gate lint --sbom sbom.json --csaf csaf.json --openvex vex.json`
+- `openvex-gate cross-check --sbom sbom.json --openvex vex.json`
+- `openvex-gate match-euvd --sbom sbom.json --euvd-snapshot euvd.json`
+- `openvex-gate generate-srp-bundle --sbom sbom.json --euvd-snapshot euvd.json --out-dir ./srp-bundle`
+- `openvex-gate export-sarif --sbom sbom.json --openvex vex.json --out results.sarif`
+- `openvex-gate verify-license`
+- `openvex-gate benchmark --iterations 500`
+- `openvex-gate-mcp` (Stdio MCP `2026-07-28`)
 
 ## MCP Tools
 

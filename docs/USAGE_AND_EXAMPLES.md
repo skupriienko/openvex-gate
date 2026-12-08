@@ -4,7 +4,7 @@
 
 ```bash
 # 1. Cross-lint SBOM + CSAF 2.0 + OpenVEX v0.2.0 + offline EUVD snapshot
-cra-csaf-openvex-linter lint \
+openvex-gate lint \
   --sbom sbom.json \
   --csaf csaf.json \
   --openvex vex.json \
@@ -12,7 +12,7 @@ cra-csaf-openvex-linter lint \
   --json
 
 # 2. Generate pre-filled 24h EU CRA Art. 14 ENISA SRP bundle (JSON + Markdown)
-cra-csaf-openvex-linter generate-srp-bundle \
+openvex-gate generate-srp-bundle \
   --sbom sbom.json \
   --openvex vex.json \
   --euvd-snapshot euvd.json \
@@ -23,10 +23,10 @@ cra-csaf-openvex-linter generate-srp-bundle \
   --contact-email "psirt@example.eu"
 
 # 3. Export SARIF 2.1.0 for GitHub Code Scanning
-cra-csaf-openvex-linter export-sarif --sbom sbom.json --openvex vex.json --out results.sarif
+openvex-gate export-sarif --sbom sbom.json --openvex vex.json --out results.sarif
 
 # 4. Run MCP 2026-07-28 stdio server
-cra-csaf-openvex-linter-mcp
+openvex-gate-mcp
 ```
 
 ## Runnable Examples

@@ -8,7 +8,7 @@ from typing import Any
 
 import pytest
 
-from cra_csaf_openvex_linter import (
+from openvex_gate import (
     check_license,
     cross_check_artifacts,
     export_sarif,
@@ -23,7 +23,7 @@ from cra_csaf_openvex_linter import (
     require_pro_license,
     semver_matches,
 )
-from cra_csaf_openvex_linter.rust_core import RustWorkerClient
+from openvex_gate.rust_core import RustWorkerClient
 
 
 def test_rust_worker_and_fallback_parity() -> None:

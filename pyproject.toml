@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cra-csaf-openvex-linter"
-version = "1.0.0"
-description = "Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, ENISA EUVD & 24h Art. 14 SRP Bundle Linter"
+name = "openvex-gate"
+version = "1.0.1"
+description = "Prevent EU Cyber Resilience Act (CRA) Article 14 compliance gaps in CI/CD. Cross-lints CycloneDX/SPDX SBOMs, CSAF 2.0, OpenVEX v0.2.0, ENISA EUVD matches, and 24h SRP bundles."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -56,20 +56,20 @@ dev = [
 ]
 
 [project.scripts]
-cra-csaf-openvex-linter = "cra_csaf_openvex_linter.cli:main"
-cra-csaf-openvex-linter-mcp = "cra_csaf_openvex_linter.mcp_server:main"
+openvex-gate = "openvex_gate.cli:main"
+openvex-gate-mcp = "openvex_gate.mcp_server:main"
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/cra-csaf-openvex-linter"
+Repository = "https://github.com/skupriienko/openvex-gate"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/cra-csaf-openvex-linter/issues"
+Issues = "https://github.com/skupriienko/openvex-gate/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-cra_csaf_openvex_linter = ["py.typed", "rust_core/py.typed"]
+openvex_gate = ["py.typed", "rust_core/py.typed"]
 
 [tool.pytest.ini_options]
 minversion = "8.0"
@@ -95,5 +95,5 @@ warn_return_any = true
 warn_unused_configs = true
 
 [tool.mutmut]
-paths_to_mutate = ["src/cra_csaf_openvex_linter"]
+paths_to_mutate = ["src/openvex_gate"]
 tests_dir = ["tests"]

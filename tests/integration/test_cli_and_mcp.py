@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 from typing import Any
 
-from cra_csaf_openvex_linter.cli import main as cli_main
-from cra_csaf_openvex_linter.mcp_server import MCP_PROTOCOL_VERSION, handle_jsonrpc, serve_stdio
+from openvex_gate.cli import main as cli_main
+from openvex_gate.mcp_server import MCP_PROTOCOL_VERSION, handle_jsonrpc, serve_stdio
 
 
 def test_cli_lint_srp_sarif_and_benchmark(

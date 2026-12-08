@@ -15,4 +15,4 @@
 
 ## Reporting a Vulnerability
 
-Please report security vulnerabilities via [GitHub Issues](https://github.com/skupriienko/cra-csaf-openvex-linter/issues) or email the maintainer listed in `pyproject.toml`. Do not disclose unpatched vulnerabilities publicly before coordination.
+Please report security vulnerabilities via [GitHub Issues](https://github.com/skupriienko/openvex-gate/issues) or email the maintainer listed in `pyproject.toml`. Do not disclose unpatched vulnerabilities publicly before coordination.

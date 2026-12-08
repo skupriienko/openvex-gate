@@ -5,9 +5,9 @@ from __future__ import annotations
 from hypothesis import given
 from hypothesis import strategies as st
 
-from cra_csaf_openvex_linter.linter import cross_check_artifacts
-from cra_csaf_openvex_linter.mcp_server import MAX_MESSAGE_BYTES, handle_raw_line
-from cra_csaf_openvex_linter.rust_core.fallback import parse_purl
+from openvex_gate.linter import cross_check_artifacts
+from openvex_gate.mcp_server import MAX_MESSAGE_BYTES, handle_raw_line
+from openvex_gate.rust_core.fallback import parse_purl
 
 
 @given(raw=st.text(min_size=0, max_size=128))

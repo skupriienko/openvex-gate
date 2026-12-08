@@ -13,5 +13,5 @@ RUN pip install --no-cache-dir . \
 
 USER appuser
 
-ENTRYPOINT ["cra-csaf-openvex-linter"]
+ENTRYPOINT ["openvex-gate"]
 CMD ["--help"]

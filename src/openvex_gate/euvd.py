@@ -15,7 +15,7 @@ from .rust_core import parse_purl, semver_matches
 EUVD_BASE_URL = "https://euvd.enisa.europa.eu/api/"
 DEFAULT_USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 cra-csaf-openvex-linter/1.0.0"
+    "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 openvex-gate/1.0.0"
 )
 
 
