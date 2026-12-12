@@ -178,7 +178,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_srp.add_argument("--out-dir", default="srp-bundle")
     p_srp.add_argument("--manufacturer", default="Example EU Software GmbH")
     p_srp.add_argument("--product", default="Connected Gateway")
-    p_srp.add_argument("--product-version", default="1.0.1")
+    p_srp.add_argument("--product-version", default="1.0.2")
     p_srp.add_argument("--contact-email", default="psirt@example.eu")
 
     p_sarif = sub.add_parser("export-sarif", help="Export findings as SARIF 2.1.0 JSON.")
