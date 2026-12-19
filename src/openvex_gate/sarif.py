@@ -26,9 +26,7 @@ def export_sarif(report: LintReport, *, tool_version: str = "1.0.0") -> dict[str
                 "id": finding.rule_id,
                 "name": finding.rule_id,
                 "shortDescription": {"text": finding.message},
-                "defaultConfiguration": {
-                    "level": _SEVERITY_TO_LEVEL.get(finding.severity, "warning")
-                },
+                "defaultConfiguration": {"level": _SEVERITY_TO_LEVEL.get(finding.severity, "warning")},
             }
 
         results.append(
@@ -41,9 +39,7 @@ def export_sarif(report: LintReport, *, tool_version: str = "1.0.0") -> dict[str
                         "physicalLocation": {
                             "artifactLocation": {"uri": finding.artifact},
                         },
-                        "logicalLocations": [
-                            {"fullyQualifiedName": finding.pointer}
-                        ],
+                        "logicalLocations": [{"fullyQualifiedName": finding.pointer}],
                     }
                 ],
             }

@@ -43,10 +43,7 @@ def parse_euvd_records(raw_data: Any) -> list[EuvdEntry]:
                     break
         cve_id = str(cve_raw).strip().upper() if cve_raw else None
         exploited = bool(
-            item.get("exploited")
-            or item.get("actively_exploited")
-            or item.get("exploited_in_wild")
-            or False
+            item.get("exploited") or item.get("actively_exploited") or item.get("exploited_in_wild") or False
         )
         raw_purls = item.get("affected_purls") or item.get("purls") or []
         affected_purls: list[str] = []

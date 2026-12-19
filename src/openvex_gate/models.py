@@ -7,9 +7,7 @@ from typing import Any, Literal
 
 Severity = Literal["error", "warning", "note"]
 
-OPENVEX_STATUSES: frozenset[str] = frozenset(
-    {"not_affected", "affected", "fixed", "under_investigation"}
-)
+OPENVEX_STATUSES: frozenset[str] = frozenset({"not_affected", "affected", "fixed", "under_investigation"})
 
 OPENVEX_JUSTIFICATIONS: frozenset[str] = frozenset(
     {

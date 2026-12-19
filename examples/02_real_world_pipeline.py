@@ -22,9 +22,7 @@ def main() -> None:
                 "SPDXID": "SPDXRef-libcurl",
                 "name": "curl",
                 "versionInfo": "8.5.0",
-                "externalRefs": [
-                    {"referenceType": "purl", "referenceLocator": "pkg:generic/curl@8.5.0"}
-                ],
+                "externalRefs": [{"referenceType": "purl", "referenceLocator": "pkg:generic/curl@8.5.0"}],
             }
         ],
     }
@@ -72,8 +70,8 @@ def main() -> None:
     print("=== 24h ENISA SRP Markdown ===")
     print(render_srp_markdown(srp_bundle))
     print("=== SARIF Version ===", sarif["version"])
-    assert report.valid is True
-    assert len(matches) == 1
+    assert report.valid is True  # noqa: S101
+    assert len(matches) == 1  # noqa: S101
 
 
 if __name__ == "__main__":

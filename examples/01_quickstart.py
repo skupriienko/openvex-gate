@@ -33,7 +33,7 @@ def main() -> None:
 
     report = cross_check_artifacts(sbom, openvex_doc=openvex)
     print(json.dumps(report.to_dict(), indent=2))
-    assert report.valid is True
+    assert report.valid is True  # noqa: S101
 
 
 if __name__ == "__main__":

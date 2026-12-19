@@ -21,11 +21,7 @@ def generate_srp_bundle(
     detected_at: str | None = None,
 ) -> dict[str, Any]:
     """Build a pre-filled 24h EU CRA Art. 14(2)(a) Early Warning ENISA SRP bundle."""
-    now = (
-        datetime.fromisoformat(detected_at.replace("Z", "+00:00"))
-        if detected_at
-        else datetime.now(UTC)
-    )
+    now = datetime.fromisoformat(detected_at.replace("Z", "+00:00")) if detected_at else datetime.now(UTC)
     deadline_24h = (now + timedelta(hours=24)).isoformat()
     deadline_72h = (now + timedelta(hours=72)).isoformat()
     deadline_14d = (now + timedelta(days=14)).isoformat()

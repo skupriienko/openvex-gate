@@ -363,9 +363,7 @@ def lint_openvex_document(doc: dict[str, Any]) -> tuple[list[VexStatement], set[
         action_statement = str(stmt.get("action_statement")).strip() if stmt.get("action_statement") else None
         impact_statement = str(stmt.get("impact_statement")).strip() if stmt.get("impact_statement") else None
 
-        if status == "not_affected" and (
-            justification is None or justification not in OPENVEX_JUSTIFICATIONS
-        ):
+        if status == "not_affected" and (justification is None or justification not in OPENVEX_JUSTIFICATIONS):
             findings.append(
                 Finding(
                     rule_id="CRA-VEX-006",

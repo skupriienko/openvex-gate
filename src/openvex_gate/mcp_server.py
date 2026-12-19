@@ -177,9 +177,7 @@ def _dispatch_tool(name: str, arguments: dict[str, Any]) -> dict[str, Any]:
                 else parse_euvd_records(arguments.get("euvd_snapshot", []))
             )
             matches = match_euvd(components, [], entries)
-            return _tool_text_result(
-                {"matches_count": len(matches), "matches": [m.to_dict() for m in matches]}
-            )
+            return _tool_text_result({"matches_count": len(matches), "matches": [m.to_dict() for m in matches]})
 
         if name == "cra_generate_srp_bundle":
             report = _run_lint_from_args(arguments)
@@ -190,9 +188,7 @@ def _dispatch_tool(name: str, arguments: dict[str, Any]) -> dict[str, Any]:
                 product_version=str(arguments.get("product_version") or "1.0.0"),
                 contact_email=str(arguments.get("contact_email") or "security@example.com"),
             )
-            return _tool_text_result(
-                {"bundle": bundle, "markdown": render_srp_markdown(bundle)}
-            )
+            return _tool_text_result({"bundle": bundle, "markdown": render_srp_markdown(bundle)})
 
         if name == "cra_export_sarif":
             report = _run_lint_from_args(arguments)

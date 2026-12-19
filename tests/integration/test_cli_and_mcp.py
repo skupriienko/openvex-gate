@@ -72,22 +72,25 @@ def test_mcp_2026_07_28_handshake_and_tools(
     assert len(tool_names) == 7
     assert "cra_lint_bundle" in tool_names
 
-    req_lines = "\n".join(
-        [
-            json.dumps({"jsonrpc": "2.0", "id": 3, "method": "ping"}),
-            json.dumps(
-                {
-                    "jsonrpc": "2.0",
-                    "id": 4,
-                    "method": "tools/call",
-                    "params": {
-                        "name": "cra_lint_bundle",
-                        "arguments": {"sbom": sample_cyclonedx_sbom, "openvex": sample_openvex},
-                    },
-                }
-            ),
-        ]
-    ).encode("utf-8") + b"\n"
+    req_lines = (
+        "\n".join(
+            [
+                json.dumps({"jsonrpc": "2.0", "id": 3, "method": "ping"}),
+                json.dumps(
+                    {
+                        "jsonrpc": "2.0",
+                        "id": 4,
+                        "method": "tools/call",
+                        "params": {
+                            "name": "cra_lint_bundle",
+                            "arguments": {"sbom": sample_cyclonedx_sbom, "openvex": sample_openvex},
+                        },
+                    }
+                ),
+            ]
+        ).encode("utf-8")
+        + b"\n"
+    )
 
     out_buf = io.BytesIO()
     rc = serve_stdio(io.BytesIO(req_lines), out_buf)

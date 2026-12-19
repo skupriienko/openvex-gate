@@ -44,7 +44,7 @@ def main() -> None:
     }
 
     report = cross_check_artifacts(sbom, csaf_doc=bad_csaf)
-    assert report.valid is False
+    assert report.valid is False  # noqa: S101
     print("Detected edge-case errors:", report.summary["errors"])
 
     client = get_worker_client()
